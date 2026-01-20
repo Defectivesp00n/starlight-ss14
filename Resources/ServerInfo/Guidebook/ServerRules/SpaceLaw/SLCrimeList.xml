@@ -6,27 +6,27 @@
   <Table Columns="6">
     <ColorBox>
       <Box>
-        1-XX - Minor
+        1-XX - Minor\n(5 min.)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        2-XX - Moderate
+        2-XX - Moderate\n(5 min.)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        3-XX - Major
+        3-XX - Major\n(5 min.)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        4-XX - Extreme
+        4-XX - Extreme\n(20 min.)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        5-XX - Capital
+        5-XX - Capital\n(See Text)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -398,6 +398,19 @@
       </Box>
     </ColorBox>
   </Table>
+  ## Quick Sentencing:
+
+  This section acts as a quick reference for sentencing guidelines based on crime severity. Review the following sections for detailed sentencing guidelines.
+
+  - Minor Crimes: Up to 5 minutes each.
+
+  - Moderate Crimes: Up to 5 minutes each.
+
+  - Major Crimes: Up to 10 minutes each.
+
+  - Extreme Crimes: Up to 20 minutes each with permanent sentences possible for severe cases. See:Extreme Crimes
+  
+  - Capital Crimes: Sentenced to permanent confinement or death. See: Capital Crimes.
 
   ## Linked Crimes:
   Crimes that are linked can not be charged together. For more information, refer to Sentencing.
